@@ -1,0 +1,27 @@
+{
+  "name": "pgvector-demo",
+  "version": "1.0.0",
+  "description": "Demo app for PostgreSQL pgvector with different indexing methods",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "setup": "node src/setup.js",
+    "seed": "node src/seed.js",
+    "query": "node src/query.js"
+  },
+  "keywords": [
+    "pgvector",
+    "postgresql",
+    "vector-search",
+    "embeddings"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "pg": "^8.11.3",
+    "pgvector": "^0.1.8",
+    "dotenv": "^16.3.1",
+    "@xenova/transformers": "^2.11.0"
+  }
+}
